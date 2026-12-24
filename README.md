@@ -30,7 +30,7 @@ The goal is a board that behaves like the DevKitM you already know, but with a c
 *Current schematic, subject to change as the design evolves.*
 
 ## PCB Layout
-![Schematic](docs/pcb.jpg)
+![pcb](Docs/pcb.jpg)
 ## Project Status
 
 This is an ongoing personal project. Current progress:
