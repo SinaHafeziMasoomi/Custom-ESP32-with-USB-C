@@ -25,12 +25,12 @@ The goal is a board that behaves like the DevKitM you already know, but with a c
 <!-- Add your schematic image here. Put the image file in a /docs folder in this repo,
      then update the path below to match the file name. -->
 
-![Schematic](Docs/schematic.png)
+![Schematic](Docs/schematic.jpg)
 
 *Current schematic, subject to change as the design evolves.*
 
 ## PCB Layout
-![Schematic](docs/pcb.png)
+![Schematic](docs/pcb.jpg)
 ## Project Status
 
 This is an ongoing personal project. Current progress:
